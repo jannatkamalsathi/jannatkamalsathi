@@ -1,4 +1,4 @@
-## Hi there 👋My name is Jannat Kamal Sathi
+## Hey,I'm Jannat Kamal Sathi
 
 <!--
 **jannatkamalsathi/jannatkamalsathi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
